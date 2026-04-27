@@ -1,1 +1,2 @@
 This is my first Git project
+And I just updated it
